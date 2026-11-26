@@ -1,0 +1,29 @@
+Return-Path: <suporte.ti.empresa@webmail-gratis.example>
+Delivered-To: joao.souza@empresa.example
+Authentication-Results: mx01.empresa.example;
+	spf=pass smtp.mailfrom=webmail-gratis.example;
+	dkim=pass header.d=webmail-gratis.example;
+	dmarc=pass header.from=webmail-gratis.example
+Received: from mx01.empresa.example (10.0.0.5) by mbx01.empresa.example
+	with SMTP; Thu, 26 Nov 2026 14:20:33 -0300
+Received: from smtp-out-41.webmail-gratis.example ([198.51.100.41])
+	by mx01.empresa.example with ESMTPS id 9d2e7b10
+	for <joao.souza@empresa.example>; Thu, 26 Nov 2026 14:20:31 -0300
+From: "helpdesk@empresa.example" <suporte.ti.empresa@webmail-gratis.example>
+To: joao.souza@empresa.example
+Subject: =?utf-8?q?Sua_senha_expira_hoje_-_a=C3=A7=C3=A3o_necess=C3=A1ria?=
+Date: Thu, 26 Nov 2026 14:20:20 -0300
+Message-ID: <CAF0exemploficticio@mail.webmail-gratis.example>
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+<html><body>
+<p>Olá, João.</p>
+<p>Sua senha de rede expira hoje. Para mantê-la, acesse o portal abaixo e
+informe sua senha atual:</p>
+<p><a href="https://empresa.login.portal-senhas.verificacao-conta.top/renovar">Portal de senhas da empresa</a></p>
+<p>Também é possível acessar por aqui:
+<a href="https://suporte@empresa-example.zip/renovar">empresa.example/renovar</a></p>
+<p>Equipe de Suporte de TI</p>
+</body></html>

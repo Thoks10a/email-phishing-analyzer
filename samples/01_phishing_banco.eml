@@ -1,0 +1,48 @@
+Return-Path: <bounce@envio-massivo.example>
+Delivered-To: maria.silva@empresa.example
+Authentication-Results: mx01.empresa.example;
+	spf=softfail (domain of transitioning bounce@envio-massivo.example does not designate 203.0.113.45 as permitted sender) smtp.mailfrom=envio-massivo.example;
+	dkim=none (message not signed);
+	dmarc=fail (p=REJECT) header.from=bancoexemp1o.example
+Received: from mx01.empresa.example (10.0.0.5) by mbx01.empresa.example
+	with SMTP; Tue, 24 Nov 2026 08:14:09 -0300
+Received: from vps-4521.hospedagem-barata.example ([203.0.113.45])
+	by mx01.empresa.example with ESMTP id 7f3a9c21
+	for <maria.silva@empresa.example>; Tue, 24 Nov 2026 08:14:07 -0300
+From: =?utf-8?q?Banco_Exemplo_-_Seguran=C3=A7a?= <alerta@bancoexemp1o.example>
+Reply-To: atendimento@recuperacao-conta.example
+To: maria.silva@empresa.example
+Subject: =?utf-8?q?URGENTE=3A_Sua_conta_ser=C3=A1_bloqueada_em_24_horas?=
+Date: Tue, 24 Nov 2026 08:13:55 -0300
+Message-ID: <20261124111355.4521@vps-4521.hospedagem-barata.example>
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="limite-01"
+
+--limite-01
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Prezado cliente,
+
+Identificamos um acesso incomum na sua conta. Para evitar o bloqueio,
+confirme seus dados em ate 24 horas:
+
+https://www.bancoexemplo.example/seguranca
+
+Atenciosamente,
+Equipe de Seguranca - Banco Exemplo
+
+--limite-01
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+<html><body>
+<p>Prezado cliente,</p>
+<p>Identificamos um acesso incomum na sua conta. Para evitar o bloqueio,
+confirme seus dados em até 24 horas:</p>
+<p><a href="http://198.51.100.23/bancoexemplo/login.php">https://www.bancoexemplo.example/seguranca</a></p>
+<p>Se preferir, use o link curto: <a href="https://bit.ly/exemplo-ficticio">clique aqui</a></p>
+<p>Atenciosamente,<br>Equipe de Segurança - Banco Exemplo</p>
+</body></html>
+
+--limite-01--

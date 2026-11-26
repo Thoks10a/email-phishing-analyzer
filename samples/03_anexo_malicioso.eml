@@ -1,0 +1,41 @@
+Return-Path: <financeiro@fornecedor-exemplo.example>
+Delivered-To: contas.pagar@empresa.example
+Authentication-Results: mx01.empresa.example;
+	spf=pass smtp.mailfrom=fornecedor-exemplo.example;
+	dkim=pass header.d=fornecedor-exemplo.example header.s=sel1;
+	dmarc=pass (p=NONE) header.from=fornecedor-exemplo.example
+Received: from mx01.empresa.example (10.0.0.5) by mbx01.empresa.example
+	with SMTP; Thu, 26 Nov 2026 09:41:12 -0300
+Received: from mail.fornecedor-exemplo.example ([192.0.2.77])
+	by mx01.empresa.example with ESMTPS id 55c0de18
+	for <contas.pagar@empresa.example>; Thu, 26 Nov 2026 09:41:10 -0300
+From: Financeiro Fornecedor Exemplo <financeiro@fornecedor-exemplo.example>
+Reply-To: cobranca.fornecedor@pagamentos-rapidos.example
+To: contas.pagar@empresa.example
+Subject: Fatura de novembro - pagamento pendente
+Date: Thu, 26 Nov 2026 09:40:58 -0300
+Message-ID: <a81c2f@mail.fornecedor-exemplo.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="limite-03"
+
+--limite-03
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Bom dia,
+
+Segue a fatura de novembro em anexo. O boleto atualizado tambem pode ser
+emitido no portal: https://xn--frnecedor-exemplo-9zb.example/boleto
+
+Obrigado,
+Financeiro
+
+--limite-03
+Content-Type: application/octet-stream; name="Fatura_2026-11.pdf.exe"
+Content-Disposition: attachment; filename="Fatura_2026-11.pdf.exe"
+Content-Transfer-Encoding: base64
+
+RXN0ZSBhcnF1aXZvIG5hbyBlIHVtIGV4ZWN1dGF2ZWwuIEUgYXBlbmFzIHVtIGV4ZW1wbG8gcGFy
+YSB0ZXN0YXIgbyBhbmFsaXNhZG9yLgo=
+
+--limite-03--

@@ -1,0 +1,42 @@
+Return-Path: <bounce-7781@bounce.lojaexemplo.example>
+Delivered-To: maria.silva@empresa.example
+Authentication-Results: mx01.empresa.example;
+	spf=pass (domain of bounce.lojaexemplo.example designates 192.0.2.10 as permitted sender) smtp.mailfrom=bounce.lojaexemplo.example;
+	dkim=pass header.d=lojaexemplo.example header.s=news2026;
+	dmarc=pass (p=QUARANTINE) header.from=lojaexemplo.example
+Received: from mx01.empresa.example (10.0.0.5) by mbx01.empresa.example
+	with SMTP; Wed, 25 Nov 2026 10:02:41 -0300
+Received: from smtp.lojaexemplo.example ([192.0.2.10])
+	by mx01.empresa.example with ESMTPS id 1b9e04aa
+	for <maria.silva@empresa.example>; Wed, 25 Nov 2026 10:02:39 -0300
+From: Loja Exemplo <novidades@lojaexemplo.example>
+To: maria.silva@empresa.example
+Subject: =?utf-8?q?Ofertas_da_semana=3A_at=C3=A9_30=25_off_em_livros?=
+Date: Wed, 25 Nov 2026 10:02:30 -0300
+Message-ID: <news-2026-11-25.7781@mail.lojaexemplo.example>
+List-Unsubscribe: <https://www.lojaexemplo.example/descadastrar?id=7781>
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="limite-02"
+
+--limite-02
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Ola, Maria!
+
+As ofertas da semana ja estao no ar: https://www.lojaexemplo.example/ofertas
+
+Para deixar de receber: https://www.lojaexemplo.example/descadastrar?id=7781
+
+--limite-02
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+<html><body>
+<p>Olá, Maria!</p>
+<p>As ofertas da semana já estão no ar:
+<a href="https://www.lojaexemplo.example/ofertas">www.lojaexemplo.example/ofertas</a></p>
+<p><a href="https://www.lojaexemplo.example/descadastrar?id=7781">Descadastrar</a></p>
+</body></html>
+
+--limite-02--
