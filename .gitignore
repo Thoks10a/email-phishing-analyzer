@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Segredos e configuração local (chaves de API nunca vão para o repositório)
+.env
+*.key
+
+# E-mails reais analisados localmente: guarde-os aqui, fora do controle de versão
+private/
+*.real.eml
+
+# Editores e sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

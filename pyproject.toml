@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "email-phishing-analyzer"
+version = "1.0.0"
+description = "Analisa cabeçalhos, links e anexos de arquivos .eml e aponta sinais de phishing."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+keywords = ["phishing", "email", "soc", "blue-team", "spf", "dkim", "dmarc"]
+
+[project.scripts]
+phishing-analyzer = "phishing_analyzer.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["phishing_analyzer*"]
