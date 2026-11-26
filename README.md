@@ -1,6 +1,6 @@
 # Email Phishing Analyzer
 
-[![Testes](https://github.com/thoks10a/email-phishing-analyzer/actions/workflows/tests.yml/badge.svg)](https://github.com/thoks10a/email-phishing-analyzer/actions/workflows/tests.yml)
+[![Testes](https://github.com/Thoks10a/email-phishing-analyzer/actions/workflows/tests.yml/badge.svg)](https://github.com/Thoks10a/email-phishing-analyzer/actions/workflows/tests.yml)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![Dependências](https://img.shields.io/badge/depend%C3%AAncias-nenhuma-brightgreen)
 ![Licença](https://img.shields.io/badge/licen%C3%A7a-MIT-lightgrey)
@@ -88,7 +88,7 @@ Precisa só do Python 3.10 ou mais recente. O projeto não tem dependências
 externas.
 
 ```bash
-git clone https://github.com/thoks10a/email-phishing-analyzer.git
+git clone https://github.com/Thoks10a/email-phishing-analyzer.git
 cd email-phishing-analyzer
 
 # Analisar um arquivo
